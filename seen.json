@@ -2436,7 +2436,31 @@
     "109162",
     "109161",
     "109160",
-    "109159"
+    "109159",
+    "108624",
+    "88918",
+    "109194",
+    "109193",
+    "109192",
+    "109191",
+    "109190",
+    "109074",
+    "106842",
+    "109068",
+    "108086",
+    "109189",
+    "109188",
+    "107347",
+    "80972",
+    "109187",
+    "108940",
+    "109186",
+    "109185",
+    "101252",
+    "109184",
+    "53315",
+    "108664",
+    "109069"
    ],
    "fails": 0,
    "initialized": true
@@ -2520,7 +2544,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 177,
+   "fails": 178,
    "initialized": false
   },
   "KPO": {
@@ -2654,7 +2678,8 @@
     "14479",
     "14591",
     "14235",
-    "14590"
+    "14590",
+    "14620"
    ],
    "fails": 0,
    "initialized": true
@@ -2983,7 +3008,13 @@
     "https://www.nesfircroft.com/job/construction-yard-manager",
     "https://www.nesfircroft.com/job/technical-advisor-welding",
     "https://www.nesfircroft.com/job/construction-management",
-    "https://www.nesfircroft.com/job/communications-engineer-33683"
+    "https://www.nesfircroft.com/job/communications-engineer-33683",
+    "https://www.nesfircroft.com/job/contract-document-management-administrator",
+    "https://www.nesfircroft.com/job/cost-controller-33698",
+    "https://www.nesfircroft.com/job/learning-systems-administrator",
+    "https://www.nesfircroft.com/job/qc--prefabrikasjonsinspektr",
+    "https://www.nesfircroft.com/job/human-rights-advisor",
+    "https://www.nesfircroft.com/job/automation-specialist-33697"
    ],
    "fails": 0,
    "initialized": true
@@ -3192,7 +3223,9 @@
     "WDR00137455",
     "EF23417-en_US",
     "87774",
-    "87792"
+    "87792",
+    "EF12534-en_US",
+    "EF23361-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -3937,7 +3970,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 7,
+   "fails": 8,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4186,7 +4219,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 45,
+   "fails": 46,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4197,7 +4230,11 @@
     "139655841",
     "139824072",
     "139892106",
-    "139892107"
+    "139892107",
+    "139985816",
+    "139985817",
+    "139982006",
+    "139982007"
    ],
    "fails": 0,
    "initialized": true
@@ -4608,7 +4645,11 @@
     "103944660176",
     "103944660192",
     "103944660144",
-    "103973594112"
+    "103973594112",
+    "103423169216",
+    "103986528128",
+    "98246025424",
+    "104002956352"
    ],
    "fails": 0,
    "initialized": true
