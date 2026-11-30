@@ -2410,7 +2410,33 @@
     "109133",
     "109132",
     "109131",
-    "109130"
+    "109130",
+    "106398",
+    "109178",
+    "109177",
+    "108726",
+    "109176",
+    "109175",
+    "109174",
+    "109173",
+    "109172",
+    "109171",
+    "109170",
+    "109169",
+    "109168",
+    "109167",
+    "106584",
+    "109166",
+    "108009",
+    "96087",
+    "103485",
+    "108884",
+    "101230",
+    "109163",
+    "109162",
+    "109161",
+    "109160",
+    "109159"
    ],
    "fails": 0,
    "initialized": true
@@ -2494,7 +2520,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 176,
+   "fails": 177,
    "initialized": false
   },
   "KPO": {
@@ -2953,7 +2979,11 @@
     "https://www.nesfircroft.com/job/principal-accounting-consultant-33666",
     "https://www.nesfircroft.com/job/unmanned-subsea-intervention-engineer",
     "https://www.nesfircroft.com/job/senior-data-engineer-33672",
-    "https://www.nesfircroft.com/job/lifting-technical-authority"
+    "https://www.nesfircroft.com/job/lifting-technical-authority",
+    "https://www.nesfircroft.com/job/construction-yard-manager",
+    "https://www.nesfircroft.com/job/technical-advisor-welding",
+    "https://www.nesfircroft.com/job/construction-management",
+    "https://www.nesfircroft.com/job/communications-engineer-33683"
    ],
    "fails": 0,
    "initialized": true
@@ -3907,7 +3937,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 6,
+   "fails": 7,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4156,7 +4186,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 44,
+   "fails": 45,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4310,7 +4340,11 @@
     "https://kpmgcca.global.huntflow.io/vacancy/junior-red-team-specialist-penetration-tester",
     "https://kpmgcca.global.huntflow.io/vacancy/consultant-6",
     "https://kpmgcca.global.huntflow.io/vacancy/manager-tax-compliance-1",
-    "https://kpmgcca.global.huntflow.io/vacancy/senior-event-specialist"
+    "https://kpmgcca.global.huntflow.io/vacancy/senior-event-specialist",
+    "https://kpmgcca.global.huntflow.io/vacancy/assistant-manager-manager-in-digital-cfo-consulting-1",
+    "https://kpmgcca.global.huntflow.io/vacancy/consultant-of-accounting-advisory-services-1",
+    "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-of-accounting-advisory-services",
+    "https://kpmgcca.global.huntflow.io/vacancy/tax-consultant-5"
    ],
    "fails": 0,
    "initialized": true
@@ -4573,7 +4607,8 @@
     "96215360672",
     "103944660176",
     "103944660192",
-    "103944660144"
+    "103944660144",
+    "103973594112"
    ],
    "fails": 0,
    "initialized": true
