@@ -2405,7 +2405,12 @@
     "109128",
     "109127",
     "109125",
-    "102238"
+    "102238",
+    "109134",
+    "109133",
+    "109132",
+    "109131",
+    "109130"
    ],
    "fails": 0,
    "initialized": true
@@ -2489,7 +2494,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 175,
+   "fails": 176,
    "initialized": false
   },
   "KPO": {
@@ -2947,7 +2952,8 @@
     "https://www.nesfircroft.com/job/product-lead-engineer",
     "https://www.nesfircroft.com/job/principal-accounting-consultant-33666",
     "https://www.nesfircroft.com/job/unmanned-subsea-intervention-engineer",
-    "https://www.nesfircroft.com/job/senior-data-engineer-33672"
+    "https://www.nesfircroft.com/job/senior-data-engineer-33672",
+    "https://www.nesfircroft.com/job/lifting-technical-authority"
    ],
    "fails": 0,
    "initialized": true
@@ -3901,7 +3907,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 5,
+   "fails": 6,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4150,7 +4156,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 43,
+   "fails": 44,
    "initialized": true
   },
   "AtyrauTechInvest": {
