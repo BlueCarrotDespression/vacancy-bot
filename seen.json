@@ -2460,7 +2460,40 @@
     "109184",
     "53315",
     "108664",
-    "109069"
+    "109069",
+    "109229",
+    "109145",
+    "109228",
+    "109227",
+    "101306",
+    "109226",
+    "109225",
+    "108548",
+    "109222",
+    "108145",
+    "109220",
+    "108278",
+    "108277",
+    "108476",
+    "109213",
+    "109219",
+    "108478",
+    "109218",
+    "108466",
+    "109217",
+    "109214",
+    "104031",
+    "109216",
+    "109215",
+    "108368",
+    "107540",
+    "109212",
+    "103065",
+    "109211",
+    "109210",
+    "102902",
+    "103318",
+    "103319"
    ],
    "fails": 0,
    "initialized": true
@@ -2544,7 +2577,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 178,
+   "fails": 179,
    "initialized": false
   },
   "KPO": {
@@ -2679,7 +2712,8 @@
     "14591",
     "14235",
     "14590",
-    "14620"
+    "14620",
+    "14029"
    ],
    "fails": 0,
    "initialized": true
@@ -3014,7 +3048,9 @@
     "https://www.nesfircroft.com/job/learning-systems-administrator",
     "https://www.nesfircroft.com/job/qc--prefabrikasjonsinspektr",
     "https://www.nesfircroft.com/job/human-rights-advisor",
-    "https://www.nesfircroft.com/job/automation-specialist-33697"
+    "https://www.nesfircroft.com/job/automation-specialist-33697",
+    "https://www.nesfircroft.com/job/mc-field-engineer-eit-33717",
+    "https://www.nesfircroft.com/job/commissioning--completions-manager"
    ],
    "fails": 0,
    "initialized": true
@@ -3225,7 +3261,11 @@
     "87774",
     "87792",
     "EF12534-en_US",
-    "EF23361-en_US"
+    "EF23361-en_US",
+    "87833",
+    "86433",
+    "86812",
+    "87832"
    ],
    "fails": 0,
    "initialized": true
@@ -3970,7 +4010,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 8,
+   "fails": 9,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4219,7 +4259,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 46,
+   "fails": 47,
    "initialized": true
   },
   "AtyrauTechInvest": {
