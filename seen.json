@@ -2520,7 +2520,47 @@
     "109250",
     "109012",
     "107289",
-    "109249"
+    "109249",
+    "108962",
+    "109393",
+    "108965",
+    "109392",
+    "109391",
+    "109390",
+    "109389",
+    "105613",
+    "109388",
+    "109387",
+    "109386",
+    "109385",
+    "106238",
+    "109384",
+    "109205",
+    "109383",
+    "109382",
+    "109381",
+    "105641",
+    "109380",
+    "109379",
+    "109378",
+    "109375",
+    "109377",
+    "109376",
+    "109373",
+    "109374",
+    "109372",
+    "96510",
+    "86554",
+    "109135",
+    "109371",
+    "104547",
+    "109370",
+    "109369",
+    "109368",
+    "109367",
+    "109366",
+    "109365",
+    "109364"
    ],
    "fails": 0,
    "initialized": true
@@ -2597,14 +2637,17 @@
     "2623",
     "3280",
     "6077",
-    "4910"
+    "4910",
+    "6295",
+    "2622",
+    "2556"
    ],
    "fails": 0,
    "initialized": true
   },
   "Worley": {
    "seen": [],
-   "fails": 180,
+   "fails": 181,
    "initialized": false
   },
   "KPO": {
@@ -2742,7 +2785,8 @@
     "14620",
     "14029",
     "14585",
-    "14633"
+    "14633",
+    "14636"
    ],
    "fails": 0,
    "initialized": true
@@ -3085,7 +3129,16 @@
     "https://www.nesfircroft.com/job/engineering-lead-mechanical",
     "https://www.nesfircroft.com/job/finance-data-analyst",
     "https://www.nesfircroft.com/job/commissioning-lead-cp6s-rotating-hu",
-    "https://www.nesfircroft.com/job/category-lead---governance-and-business-integration"
+    "https://www.nesfircroft.com/job/category-lead---governance-and-business-integration",
+    "https://www.nesfircroft.com/job/sr-tech-lead--software-engineering--ai",
+    "https://www.nesfircroft.com/job/facilities-engineer-ii-33765",
+    "https://www.nesfircroft.com/job/mechanical-engineer-33768",
+    "https://www.nesfircroft.com/job/solution-architect---data--analytics",
+    "https://www.nesfircroft.com/job/cad-operator-33776",
+    "https://www.nesfircroft.com/job/offshore-drilling-materials-coordinator-33759",
+    "https://www.nesfircroft.com/job/automation--system-integration-lead",
+    "https://www.nesfircroft.com/job/sr-project-systems-coordinator",
+    "https://www.nesfircroft.com/job/field-communications-technician-iii-33767"
    ],
    "fails": 0,
    "initialized": true
@@ -3302,7 +3355,11 @@
     "86812",
     "87832",
     "EF18600-en_US",
-    "EF18688-en_US"
+    "EF18688-en_US",
+    "EF22127-en_US",
+    "EF19272-en_US",
+    "EF23342-en_US",
+    "87852"
    ],
    "fails": 0,
    "initialized": true
@@ -4047,7 +4104,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 10,
+   "fails": 11,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4296,7 +4353,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 48,
+   "fails": 49,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4729,7 +4786,11 @@
     "104002956352",
     "104041206272",
     "104034597840",
-    "104034597856"
+    "104034597856",
+    "104073030928",
+    "104118690400",
+    "104118690416",
+    "104088989632"
    ],
    "fails": 0,
    "initialized": true
