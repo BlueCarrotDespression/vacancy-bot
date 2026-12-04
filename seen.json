@@ -2560,7 +2560,28 @@
     "109367",
     "109366",
     "109365",
-    "109364"
+    "109364",
+    "109443",
+    "109441",
+    "109440",
+    "109439",
+    "108858",
+    "109438",
+    "109437",
+    "104017",
+    "109436",
+    "109435",
+    "109434",
+    "105795",
+    "109400",
+    "109432",
+    "109231",
+    "109431",
+    "109430",
+    "109427",
+    "109426",
+    "109429",
+    "109428"
    ],
    "fails": 0,
    "initialized": true
@@ -2647,7 +2668,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 181,
+   "fails": 182,
    "initialized": false
   },
   "KPO": {
@@ -2655,7 +2676,8 @@
     "https://hr.kpo.kz/vacancy/931",
     "https://hr.kpo.kz/vacancy/932",
     "https://hr.kpo.kz/vacancy/933",
-    "https://hr.kpo.kz/vacancy/934"
+    "https://hr.kpo.kz/vacancy/934",
+    "https://hr.kpo.kz/vacancy/935"
    ],
    "fails": 0,
    "initialized": true
@@ -3138,7 +3160,10 @@
     "https://www.nesfircroft.com/job/offshore-drilling-materials-coordinator-33759",
     "https://www.nesfircroft.com/job/automation--system-integration-lead",
     "https://www.nesfircroft.com/job/sr-project-systems-coordinator",
-    "https://www.nesfircroft.com/job/field-communications-technician-iii-33767"
+    "https://www.nesfircroft.com/job/field-communications-technician-iii-33767",
+    "https://www.nesfircroft.com/job/commissioning-superintendent-33786",
+    "https://www.nesfircroft.com/job/reporting-analyst-33790",
+    "https://www.nesfircroft.com/job/operation--maintenance--senior-engineer"
    ],
    "fails": 0,
    "initialized": true
@@ -4104,7 +4129,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 11,
+   "fails": 12,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4353,7 +4378,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 49,
+   "fails": 50,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4790,7 +4815,8 @@
     "104073030928",
     "104118690400",
     "104118690416",
-    "104088989632"
+    "104088989632",
+    "104131216864"
    ],
    "fails": 0,
    "initialized": true
