@@ -2581,7 +2581,42 @@
     "109427",
     "109426",
     "109429",
-    "109428"
+    "109428",
+    "108029",
+    "108361",
+    "109482",
+    "109481",
+    "109480",
+    "109479",
+    "109478",
+    "109477",
+    "109475",
+    "109476",
+    "109474",
+    "109473",
+    "109472",
+    "109471",
+    "109470",
+    "109469",
+    "109468",
+    "109467",
+    "109466",
+    "109465",
+    "109464",
+    "109073",
+    "109463",
+    "108802",
+    "109462",
+    "109461",
+    "109460",
+    "109459",
+    "109277",
+    "109458",
+    "109457",
+    "104133",
+    "109456",
+    "107852",
+    "109280"
    ],
    "fails": 0,
    "initialized": true
@@ -2661,14 +2696,15 @@
     "4910",
     "6295",
     "2622",
-    "2556"
+    "2556",
+    "6313"
    ],
    "fails": 0,
    "initialized": true
   },
   "Worley": {
    "seen": [],
-   "fails": 182,
+   "fails": 183,
    "initialized": false
   },
   "KPO": {
@@ -2677,7 +2713,8 @@
     "https://hr.kpo.kz/vacancy/932",
     "https://hr.kpo.kz/vacancy/933",
     "https://hr.kpo.kz/vacancy/934",
-    "https://hr.kpo.kz/vacancy/935"
+    "https://hr.kpo.kz/vacancy/935",
+    "https://hr.kpo.kz/vacancy/936"
    ],
    "fails": 0,
    "initialized": true
@@ -3163,7 +3200,13 @@
     "https://www.nesfircroft.com/job/field-communications-technician-iii-33767",
     "https://www.nesfircroft.com/job/commissioning-superintendent-33786",
     "https://www.nesfircroft.com/job/reporting-analyst-33790",
-    "https://www.nesfircroft.com/job/operation--maintenance--senior-engineer"
+    "https://www.nesfircroft.com/job/operation--maintenance--senior-engineer",
+    "https://www.nesfircroft.com/job/test-engineer-33803",
+    "https://www.nesfircroft.com/job/product-engineer",
+    "https://www.nesfircroft.com/job/metode---rigg--lft",
+    "https://www.nesfircroft.com/job/sr-digital-project-engineer",
+    "https://www.nesfircroft.com/job/handover-coordinator-33797",
+    "https://www.nesfircroft.com/job/manufacturing-planner"
    ],
    "fails": 0,
    "initialized": true
@@ -4129,7 +4172,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 12,
+   "fails": 13,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4378,7 +4421,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 50,
+   "fails": 51,
    "initialized": true
   },
   "AtyrauTechInvest": {
