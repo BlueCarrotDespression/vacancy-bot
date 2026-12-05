@@ -2617,7 +2617,8 @@
     "109456",
     "107852",
     "109280",
-    "105957"
+    "105957",
+    "109484"
    ],
    "fails": 0,
    "initialized": true
@@ -2705,7 +2706,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 185,
+   "fails": 186,
    "initialized": false
   },
   "KPO": {
@@ -3428,7 +3429,9 @@
     "EF22127-en_US",
     "EF19272-en_US",
     "EF23342-en_US",
-    "87852"
+    "87852",
+    "WDR00137325",
+    "EF23125-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -4173,7 +4176,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 15,
+   "fails": 16,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4422,7 +4425,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 53,
+   "fails": 54,
    "initialized": true
   },
   "AtyrauTechInvest": {
