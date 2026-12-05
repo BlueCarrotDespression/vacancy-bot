@@ -2706,7 +2706,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 186,
+   "fails": 187,
    "initialized": false
   },
   "KPO": {
@@ -4176,7 +4176,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 16,
+   "fails": 17,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4425,7 +4425,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 54,
+   "fails": 55,
    "initialized": true
   },
   "AtyrauTechInvest": {
