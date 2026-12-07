@@ -2647,7 +2647,36 @@
     "109516",
     "109515",
     "102818",
-    "109514"
+    "109514",
+    "109542",
+    "109557",
+    "109151",
+    "109556",
+    "109555",
+    "109554",
+    "109552",
+    "109551",
+    "108376",
+    "109550",
+    "109549",
+    "109548",
+    "109547",
+    "109546",
+    "109545",
+    "109544",
+    "103942",
+    "109350",
+    "109543",
+    "109541",
+    "109540",
+    "107267",
+    "109539",
+    "109538",
+    "109536",
+    "109537",
+    "109535",
+    "109057",
+    "109534"
    ],
    "fails": 0,
    "initialized": true
@@ -2728,14 +2757,15 @@
     "6295",
     "2622",
     "2556",
-    "6313"
+    "6313",
+    "6336"
    ],
    "fails": 0,
    "initialized": true
   },
   "Worley": {
    "seen": [],
-   "fails": 192,
+   "fails": 193,
    "initialized": false
   },
   "KPO": {
@@ -2877,7 +2907,8 @@
     "14585",
     "14633",
     "14636",
-    "14638"
+    "14638",
+    "14637"
    ],
    "fails": 0,
    "initialized": true
@@ -3238,7 +3269,9 @@
     "https://www.nesfircroft.com/job/metode---rigg--lft",
     "https://www.nesfircroft.com/job/sr-digital-project-engineer",
     "https://www.nesfircroft.com/job/handover-coordinator-33797",
-    "https://www.nesfircroft.com/job/manufacturing-planner"
+    "https://www.nesfircroft.com/job/manufacturing-planner",
+    "https://www.nesfircroft.com/job/sps-qa-qc-lead",
+    "https://www.nesfircroft.com/job/procurement-partner"
    ],
    "fails": 0,
    "initialized": true
@@ -3461,7 +3494,10 @@
     "EF23342-en_US",
     "87852",
     "WDR00137325",
-    "EF23125-en_US"
+    "EF23125-en_US",
+    "87872",
+    "EF24097-en_US",
+    "EF24098-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -4206,7 +4242,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 22,
+   "fails": 23,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4455,7 +4491,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 60,
+   "fails": 61,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4896,7 +4932,12 @@
     "104131216864",
     "104178273808",
     "100944876144",
-    "101633707600"
+    "101633707600",
+    "104298457680",
+    "104298457744",
+    "104298457712",
+    "104304892416",
+    "104304892288"
    ],
    "fails": 0,
    "initialized": true
