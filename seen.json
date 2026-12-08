@@ -2703,7 +2703,38 @@
     "108946",
     "108770",
     "109498",
-    "109571"
+    "109571",
+    "109608",
+    "109607",
+    "109606",
+    "109605",
+    "109603",
+    "108479",
+    "109602",
+    "109601",
+    "109599",
+    "109600",
+    "107499",
+    "109598",
+    "100760",
+    "109597",
+    "108380",
+    "109596",
+    "109595",
+    "109594",
+    "109593",
+    "109592",
+    "109591",
+    "109445",
+    "108937",
+    "109590",
+    "104098",
+    "107297",
+    "108801",
+    "109345",
+    "109589",
+    "109588",
+    "109005"
    ],
    "fails": 0,
    "initialized": true
@@ -2792,7 +2823,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 194,
+   "fails": 195,
    "initialized": false
   },
   "KPO": {
@@ -2803,7 +2834,8 @@
     "https://hr.kpo.kz/vacancy/934",
     "https://hr.kpo.kz/vacancy/935",
     "https://hr.kpo.kz/vacancy/936",
-    "https://hr.kpo.kz/vacancy/900"
+    "https://hr.kpo.kz/vacancy/900",
+    "https://hr.kpo.kz/vacancy/910"
    ],
    "fails": 0,
    "initialized": true
@@ -3301,7 +3333,10 @@
     "https://www.nesfircroft.com/job/sps-qa-qc-lead",
     "https://www.nesfircroft.com/job/procurement-partner",
     "https://www.nesfircroft.com/job/business-administrator-33843",
-    "https://www.nesfircroft.com/job/contract-manager-33844"
+    "https://www.nesfircroft.com/job/contract-manager-33844",
+    "https://www.nesfircroft.com/job/mud-engineer-33865",
+    "https://www.nesfircroft.com/job/process-engineer-33863",
+    "https://www.nesfircroft.com/job/senior-it-project-manager--supply-chain--logistics"
    ],
    "fails": 0,
    "initialized": true
@@ -4272,7 +4307,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 24,
+   "fails": 25,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4521,7 +4556,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 62,
+   "fails": 63,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4683,7 +4718,8 @@
     "https://kpmgcca.global.huntflow.io/vacancy/assistant-manager-manager-in-digital-cfo-consulting-1",
     "https://kpmgcca.global.huntflow.io/vacancy/consultant-of-accounting-advisory-services-1",
     "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-of-accounting-advisory-services",
-    "https://kpmgcca.global.huntflow.io/vacancy/tax-consultant-5"
+    "https://kpmgcca.global.huntflow.io/vacancy/tax-consultant-5",
+    "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-digital-cfo-consulting"
    ],
    "fails": 0,
    "initialized": true
@@ -4968,7 +5004,9 @@
     "104298457712",
     "104304892416",
     "104304892288",
-    "102293425936"
+    "102293425936",
+    "104347650592",
+    "98409048736"
    ],
    "fails": 0,
    "initialized": true
