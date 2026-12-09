@@ -2753,7 +2753,35 @@
     "109611",
     "109610",
     "101452",
-    "109609"
+    "109609",
+    "109656",
+    "101503",
+    "102917",
+    "109403",
+    "109452",
+    "109655",
+    "109654",
+    "109653",
+    "109652",
+    "109651",
+    "109650",
+    "109649",
+    "109511",
+    "109648",
+    "109647",
+    "109646",
+    "109641",
+    "109645",
+    "99020",
+    "109644",
+    "109643",
+    "109496",
+    "109491",
+    "109604",
+    "109363",
+    "109489",
+    "109637",
+    "102124"
    ],
    "fails": 0,
    "initialized": true
@@ -2842,7 +2870,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 196,
+   "fails": 197,
    "initialized": false
   },
   "KPO": {
@@ -2987,7 +3015,11 @@
     "14633",
     "14636",
     "14638",
-    "14637"
+    "14637",
+    "14656",
+    "14484",
+    "14655",
+    "14614"
    ],
    "fails": 0,
    "initialized": true
@@ -3355,7 +3387,13 @@
     "https://www.nesfircroft.com/job/contract-manager-33844",
     "https://www.nesfircroft.com/job/mud-engineer-33865",
     "https://www.nesfircroft.com/job/process-engineer-33863",
-    "https://www.nesfircroft.com/job/senior-it-project-manager--supply-chain--logistics"
+    "https://www.nesfircroft.com/job/senior-it-project-manager--supply-chain--logistics",
+    "https://www.nesfircroft.com/job/senior-structural-mooring-engineer-33879",
+    "https://www.nesfircroft.com/job/zerspanungsmechaniker-mwd-drehtechnik",
+    "https://www.nesfircroft.com/job/recruitment-specilist",
+    "https://www.nesfircroft.com/job/structural-mooring-engineer-junior",
+    "https://www.nesfircroft.com/job/sr-machinery-engineer",
+    "https://www.nesfircroft.com/job/dealhandler"
    ],
    "fails": 0,
    "initialized": true
@@ -3581,7 +3619,8 @@
     "EF23125-en_US",
     "87872",
     "EF24097-en_US",
-    "EF24098-en_US"
+    "EF24098-en_US",
+    "87892"
    ],
    "fails": 0,
    "initialized": true
@@ -4326,7 +4365,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 26,
+   "fails": 27,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4575,7 +4614,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 64,
+   "fails": 65,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4738,7 +4777,8 @@
     "https://kpmgcca.global.huntflow.io/vacancy/consultant-of-accounting-advisory-services-1",
     "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-of-accounting-advisory-services",
     "https://kpmgcca.global.huntflow.io/vacancy/tax-consultant-5",
-    "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-digital-cfo-consulting"
+    "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-digital-cfo-consulting",
+    "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-in-digital-cfo-1"
    ],
    "fails": 0,
    "initialized": true
@@ -5025,7 +5065,10 @@
     "104304892288",
     "102293425936",
     "104347650592",
-    "98409048736"
+    "98409048736",
+    "104376923600",
+    "104388926544",
+    "104388926560"
    ],
    "fails": 0,
    "initialized": true
