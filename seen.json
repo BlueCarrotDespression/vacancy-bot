@@ -2781,7 +2781,31 @@
     "109363",
     "109489",
     "109637",
-    "102124"
+    "102124",
+    "109668",
+    "103847",
+    "109667",
+    "109666",
+    "109561",
+    "109559",
+    "109665",
+    "95299",
+    "109664",
+    "103102",
+    "109663",
+    "84773",
+    "109662",
+    "107113",
+    "109487",
+    "109657",
+    "78227",
+    "109425",
+    "109423",
+    "109444",
+    "109490",
+    "100661",
+    "104177",
+    "104176"
    ],
    "fails": 0,
    "initialized": true
@@ -2870,7 +2894,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 197,
+   "fails": 198,
    "initialized": false
   },
   "KPO": {
@@ -3019,7 +3043,9 @@
     "14656",
     "14484",
     "14655",
-    "14614"
+    "14614",
+    "14662",
+    "14660"
    ],
    "fails": 0,
    "initialized": true
@@ -3393,7 +3419,8 @@
     "https://www.nesfircroft.com/job/recruitment-specilist",
     "https://www.nesfircroft.com/job/structural-mooring-engineer-junior",
     "https://www.nesfircroft.com/job/sr-machinery-engineer",
-    "https://www.nesfircroft.com/job/dealhandler"
+    "https://www.nesfircroft.com/job/dealhandler",
+    "https://www.nesfircroft.com/job/lead-installation-engineering-services"
    ],
    "fails": 0,
    "initialized": true
@@ -3620,7 +3647,8 @@
     "87872",
     "EF24097-en_US",
     "EF24098-en_US",
-    "87892"
+    "87892",
+    "WDR00137397"
    ],
    "fails": 0,
    "initialized": true
@@ -4365,7 +4393,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 27,
+   "fails": 28,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4614,7 +4642,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 65,
+   "fails": 66,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -5068,7 +5096,16 @@
     "98409048736",
     "104376923600",
     "104388926544",
-    "104388926560"
+    "104388926560",
+    "104304892336",
+    "104304892320",
+    "104002956368",
+    "104135151712",
+    "104015577264",
+    "103879474832",
+    "103879474800",
+    "103819082016",
+    "103986528112"
    ],
    "fails": 0,
    "initialized": true
