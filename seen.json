@@ -2805,7 +2805,47 @@
     "109490",
     "100661",
     "104177",
-    "104176"
+    "104176",
+    "109705",
+    "109704",
+    "108791",
+    "108793",
+    "108781",
+    "109703",
+    "109702",
+    "109701",
+    "109700",
+    "109698",
+    "109697",
+    "109696",
+    "109695",
+    "103975",
+    "109694",
+    "109693",
+    "109692",
+    "100482",
+    "109690",
+    "109689",
+    "109688",
+    "100189",
+    "109687",
+    "109686",
+    "109685",
+    "109684",
+    "109683",
+    "109682",
+    "109681",
+    "109680",
+    "109679",
+    "109678",
+    "109677",
+    "109676",
+    "107807",
+    "109675",
+    "109674",
+    "104438",
+    "109673",
+    "109672"
    ],
    "fails": 0,
    "initialized": true
@@ -2894,7 +2934,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 198,
+   "fails": 199,
    "initialized": false
   },
   "KPO": {
@@ -3045,7 +3085,8 @@
     "14655",
     "14614",
     "14662",
-    "14660"
+    "14660",
+    "14461"
    ],
    "fails": 0,
    "initialized": true
@@ -3420,7 +3461,16 @@
     "https://www.nesfircroft.com/job/structural-mooring-engineer-junior",
     "https://www.nesfircroft.com/job/sr-machinery-engineer",
     "https://www.nesfircroft.com/job/dealhandler",
-    "https://www.nesfircroft.com/job/lead-installation-engineering-services"
+    "https://www.nesfircroft.com/job/lead-installation-engineering-services",
+    "https://www.nesfircroft.com/job/clerk-administrative---smp-with-saudi-aramco",
+    "https://www.nesfircroft.com/job/hvac-project-engineer-33920",
+    "https://www.nesfircroft.com/job/senior-cybersecurity-analyst",
+    "https://www.nesfircroft.com/job/operating-system-analyst---smp-with-saudi-aramco",
+    "https://www.nesfircroft.com/job/field-labor",
+    "https://www.nesfircroft.com/job/chemical-engineer---smp-with-saudi-aramco",
+    "https://www.nesfircroft.com/job/project-engineer-iii-33934",
+    "https://www.nesfircroft.com/job/business-system-analyst---saudi---smp-with-saudi-aramco",
+    "https://www.nesfircroft.com/job/commissioning-lead-33926"
    ],
    "fails": 0,
    "initialized": true
@@ -3648,7 +3698,8 @@
     "EF24097-en_US",
     "EF24098-en_US",
     "87892",
-    "WDR00137397"
+    "WDR00137397",
+    "EF24050-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -4393,7 +4444,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 28,
+   "fails": 29,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4642,7 +4693,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 66,
+   "fails": 67,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -5105,7 +5156,10 @@
     "103879474832",
     "103879474800",
     "103819082016",
-    "103986528112"
+    "103986528112",
+    "104433527248",
+    "104437234224",
+    "104419999696"
    ],
    "fails": 0,
    "initialized": true
