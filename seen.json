@@ -2845,7 +2845,45 @@
     "109674",
     "104438",
     "109673",
-    "109672"
+    "109672",
+    "109770",
+    "109769",
+    "109768",
+    "109767",
+    "109766",
+    "109765",
+    "109764",
+    "109761",
+    "109763",
+    "109762",
+    "109760",
+    "109759",
+    "109758",
+    "109757",
+    "109756",
+    "109755",
+    "109754",
+    "109751",
+    "109741",
+    "109749",
+    "109748",
+    "108382",
+    "109747",
+    "109746",
+    "109745",
+    "99918",
+    "109744",
+    "109716",
+    "109740",
+    "109739",
+    "109738",
+    "109737",
+    "109736",
+    "109735",
+    "109734",
+    "109733",
+    "109732",
+    "109731"
    ],
    "fails": 0,
    "initialized": true
@@ -2934,7 +2972,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 199,
+   "fails": 200,
    "initialized": false
   },
   "KPO": {
@@ -3086,7 +3124,10 @@
     "14614",
     "14662",
     "14660",
-    "14461"
+    "14461",
+    "14665",
+    "14664",
+    "14658"
    ],
    "fails": 0,
    "initialized": true
@@ -3470,7 +3511,13 @@
     "https://www.nesfircroft.com/job/chemical-engineer---smp-with-saudi-aramco",
     "https://www.nesfircroft.com/job/project-engineer-iii-33934",
     "https://www.nesfircroft.com/job/business-system-analyst---saudi---smp-with-saudi-aramco",
-    "https://www.nesfircroft.com/job/commissioning-lead-33926"
+    "https://www.nesfircroft.com/job/commissioning-lead-33926",
+    "https://www.nesfircroft.com/job/warehouse-supervisor-33945",
+    "https://www.nesfircroft.com/job/senior-project-engineer-33952",
+    "https://www.nesfircroft.com/job/senior-cfd-simulation-engineer",
+    "https://www.nesfircroft.com/job/senior-ei-engineer-33944",
+    "https://www.nesfircroft.com/job/senior-contract-analyst-33941",
+    "https://www.nesfircroft.com/job/senior-materials--welding-engineer-p4"
    ],
    "fails": 0,
    "initialized": true
@@ -3699,7 +3746,8 @@
     "EF24098-en_US",
     "87892",
     "WDR00137397",
-    "EF24050-en_US"
+    "EF24050-en_US",
+    "EF24409-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -4444,7 +4492,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 29,
+   "fails": 30,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4693,7 +4741,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 67,
+   "fails": 68,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -5159,7 +5207,12 @@
     "103986528112",
     "104433527248",
     "104437234224",
-    "104419999696"
+    "104419999696",
+    "104472319472",
+    "104472319456",
+    "104458098208",
+    "104458098192",
+    "104465008720"
    ],
    "fails": 0,
    "initialized": true
