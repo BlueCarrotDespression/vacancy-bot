@@ -2974,7 +2974,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 201,
+   "fails": 202,
    "initialized": false
   },
   "KPO": {
@@ -3519,7 +3519,8 @@
     "https://www.nesfircroft.com/job/senior-cfd-simulation-engineer",
     "https://www.nesfircroft.com/job/senior-ei-engineer-33944",
     "https://www.nesfircroft.com/job/senior-contract-analyst-33941",
-    "https://www.nesfircroft.com/job/senior-materials--welding-engineer-p4"
+    "https://www.nesfircroft.com/job/senior-materials--welding-engineer-p4",
+    "https://www.nesfircroft.com/job/shipping-clerk"
    ],
    "fails": 0,
    "initialized": true
@@ -4498,7 +4499,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 31,
+   "fails": 32,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4747,7 +4748,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 69,
+   "fails": 70,
    "initialized": true
   },
   "AtyrauTechInvest": {
