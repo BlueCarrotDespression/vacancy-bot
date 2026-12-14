@@ -2885,7 +2885,34 @@
     "109732",
     "109731",
     "109773",
-    "91137"
+    "91137",
+    "109838",
+    "109839",
+    "108483",
+    "109837",
+    "109836",
+    "109835",
+    "109833",
+    "109834",
+    "106239",
+    "109832",
+    "109831",
+    "109830",
+    "109726",
+    "109828",
+    "109827",
+    "109826",
+    "109825",
+    "109824",
+    "109823",
+    "109822",
+    "109821",
+    "109820",
+    "109819",
+    "109818",
+    "109815",
+    "104792",
+    "109817"
    ],
    "fails": 0,
    "initialized": true
@@ -2899,7 +2926,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 0,
+   "fails": 1,
    "initialized": true
   },
   "Ten Oil": {
@@ -2922,7 +2949,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 0,
+   "fails": 1,
    "initialized": true
   },
   "Silleno": {
@@ -2974,7 +3001,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 203,
+   "fails": 204,
    "initialized": false
   },
   "KPO": {
