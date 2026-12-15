@@ -2912,7 +2912,39 @@
     "109818",
     "109815",
     "104792",
-    "109817"
+    "109817",
+    "109914",
+    "109912",
+    "109913",
+    "109911",
+    "109910",
+    "109344",
+    "109909",
+    "109907",
+    "109904",
+    "109903",
+    "109902",
+    "109901",
+    "109900",
+    "105726",
+    "109899",
+    "109898",
+    "109897",
+    "109896",
+    "109895",
+    "106268",
+    "109893",
+    "109892",
+    "109890",
+    "108824",
+    "109889",
+    "109888",
+    "109887",
+    "109885",
+    "109884",
+    "109883",
+    "109882",
+    "103405"
    ],
    "fails": 0,
    "initialized": true
@@ -2926,7 +2958,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 1,
+   "fails": 2,
    "initialized": true
   },
   "Ten Oil": {
@@ -2949,7 +2981,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 1,
+   "fails": 2,
    "initialized": true
   },
   "Silleno": {
@@ -3001,7 +3033,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 204,
+   "fails": 205,
    "initialized": false
   },
   "KPO": {
@@ -3156,7 +3188,47 @@
     "14461",
     "14665",
     "14664",
-    "14658"
+    "14658",
+    "14659",
+    "14674",
+    "14676",
+    "14677",
+    "14668",
+    "14667",
+    "14672",
+    "14671",
+    "14670",
+    "14669",
+    "14556",
+    "14558",
+    "14564",
+    "14481",
+    "14300",
+    "14444",
+    "14451",
+    "14456",
+    "14457",
+    "14338",
+    "14403",
+    "14397",
+    "14400",
+    "14360",
+    "14344",
+    "14341",
+    "14335",
+    "14181",
+    "14282",
+    "14273",
+    "14221",
+    "13910",
+    "14174",
+    "14107",
+    "14099",
+    "14097",
+    "14026",
+    "14039",
+    "14030",
+    "14025"
    ],
    "fails": 0,
    "initialized": true
@@ -3547,7 +3619,15 @@
     "https://www.nesfircroft.com/job/senior-ei-engineer-33944",
     "https://www.nesfircroft.com/job/senior-contract-analyst-33941",
     "https://www.nesfircroft.com/job/senior-materials--welding-engineer-p4",
-    "https://www.nesfircroft.com/job/shipping-clerk"
+    "https://www.nesfircroft.com/job/shipping-clerk",
+    "https://www.nesfircroft.com/job/insulation-and-surface-protection-supervisor",
+    "https://www.nesfircroft.com/job/pistonbully-operator",
+    "https://www.nesfircroft.com/job/sps-project-engineer-34005",
+    "https://www.nesfircroft.com/job/surf-lead-pipeline-engineer",
+    "https://www.nesfircroft.com/job/mwd-specialist-33996",
+    "https://www.nesfircroft.com/job/senior-cfd-simulation-engineer-33966",
+    "https://www.nesfircroft.com/job/ptw-koordinator",
+    "https://www.nesfircroft.com/job/process---senior-engineer-33997"
    ],
    "fails": 0,
    "initialized": true
@@ -3781,7 +3861,8 @@
     "EF23815-en_US",
     "EF23855-en_US",
     "EF18199-en_US",
-    "87912"
+    "87912",
+    "EF24518-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -4526,7 +4607,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 33,
+   "fails": 34,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4775,7 +4856,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 71,
+   "fails": 72,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4802,7 +4883,7 @@
   },
   "KMG": {
    "seen": [],
-   "fails": 0,
+   "fails": 1,
    "initialized": true
   },
   "KPMG Kazakhstan": {
@@ -4939,7 +5020,8 @@
     "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-of-accounting-advisory-services",
     "https://kpmgcca.global.huntflow.io/vacancy/tax-consultant-5",
     "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-digital-cfo-consulting",
-    "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-in-digital-cfo-1"
+    "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-in-digital-cfo-1",
+    "https://kpmgcca.global.huntflow.io/vacancy/associate-project-finance"
    ],
    "fails": 0,
    "initialized": true
@@ -5248,7 +5330,9 @@
     "104458098192",
     "104465008720",
     "104482918064",
-    "104482918048"
+    "104482918048",
+    "104612833984",
+    "104555002160"
    ],
    "fails": 0,
    "initialized": true
