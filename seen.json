@@ -7,8 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "99211",
-    "99208",
     "106708",
     "106864",
     "106365",
@@ -3006,7 +3004,9 @@
     "109983",
     "109978",
     "109976",
-    "109974"
+    "109974",
+    "100421",
+    "101339"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 8,
+   "fails": 9,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 8,
+   "fails": 9,
    "initialized": true
   },
   "Silleno": {
@@ -3095,7 +3095,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 211,
+   "fails": 212,
    "initialized": false
   },
   "KPO": {
@@ -3705,7 +3705,8 @@
     "https://www.nesfircroft.com/job/mwd-specialist-34044",
     "https://www.nesfircroft.com/job/construction-superintendent-lq4n-structural",
     "https://www.nesfircroft.com/job/technical-safetysenior-engineer-34049",
-    "https://www.nesfircroft.com/job/procurement-admin"
+    "https://www.nesfircroft.com/job/procurement-admin",
+    "https://www.nesfircroft.com/job/superviseur-hse--preparation-et-execution-darret-majeur-hf"
    ],
    "fails": 0,
    "initialized": true
@@ -3945,7 +3946,7 @@
     "87072",
     "EF24447-en_US"
    ],
-   "fails": 0,
+   "fails": 1,
    "initialized": true
   },
   "PwC Kazakhstan": {
@@ -4689,7 +4690,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 40,
+   "fails": 41,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4938,7 +4939,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 78,
+   "fails": 79,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4965,7 +4966,7 @@
   },
   "KMG": {
    "seen": [],
-   "fails": 7,
+   "fails": 8,
    "initialized": true
   },
   "KPMG Kazakhstan": {
