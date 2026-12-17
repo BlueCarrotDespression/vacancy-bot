@@ -2976,7 +2976,32 @@
     "109921",
     "109876",
     "109920",
-    "109919"
+    "109919",
+    "109972",
+    "109971",
+    "109786",
+    "109969",
+    "109968",
+    "109970",
+    "109967",
+    "108283",
+    "109966",
+    "109964",
+    "106102",
+    "109963",
+    "109962",
+    "109961",
+    "109960",
+    "109959",
+    "109958",
+    "109957",
+    "102407",
+    "109956",
+    "109955",
+    "109488",
+    "109954",
+    "109908",
+    "108023"
    ],
    "fails": 0,
    "initialized": true
@@ -2990,7 +3015,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 6,
+   "fails": 7,
    "initialized": true
   },
   "Ten Oil": {
@@ -3013,7 +3038,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 6,
+   "fails": 7,
    "initialized": true
   },
   "Silleno": {
@@ -3065,7 +3090,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 209,
+   "fails": 210,
    "initialized": false
   },
   "KPO": {
@@ -3672,7 +3697,9 @@
     "https://www.nesfircroft.com/job/manufacturing-specialist-1---material-plan--execution_mb30-34026",
     "https://www.nesfircroft.com/job/electrical-maintenance-technician-34039",
     "https://www.nesfircroft.com/job/shop-mechanic-34043",
-    "https://www.nesfircroft.com/job/mwd-specialist-34044"
+    "https://www.nesfircroft.com/job/mwd-specialist-34044",
+    "https://www.nesfircroft.com/job/construction-superintendent-lq4n-structural",
+    "https://www.nesfircroft.com/job/technical-safetysenior-engineer-34049"
    ],
    "fails": 0,
    "initialized": true
@@ -3934,7 +3961,8 @@
     "PWCECE772279WDEXTERNALENEA",
     "PWCECE772318WDEXTERNALENEA",
     "PWCECE775068WDEXTERNALENEA",
-    "PWCECE776602WDEXTERNALENEA"
+    "PWCECE776602WDEXTERNALENEA",
+    "PWCECE780764WDEXTERNALENEA"
    ],
    "fails": 0,
    "initialized": true
@@ -4653,7 +4681,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 38,
+   "fails": 39,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4902,7 +4930,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 76,
+   "fails": 77,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4929,7 +4957,7 @@
   },
   "KMG": {
    "seen": [],
-   "fails": 5,
+   "fails": 6,
    "initialized": true
   },
   "KPMG Kazakhstan": {
