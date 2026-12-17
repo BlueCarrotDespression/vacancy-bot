@@ -7,23 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "106773",
-    "106872",
-    "106847",
-    "105625",
-    "101339",
-    "100421",
-    "106779",
-    "105703",
-    "106866",
-    "106855",
-    "106869",
-    "106868",
-    "106867",
-    "99209",
-    "99207",
-    "99220",
-    "99213",
     "99211",
     "99208",
     "106708",
@@ -3001,7 +2984,29 @@
     "109488",
     "109954",
     "109908",
-    "108023"
+    "108023",
+    "109993",
+    "109992",
+    "109991",
+    "109990",
+    "109989",
+    "109988",
+    "109973",
+    "109975",
+    "109986",
+    "109987",
+    "109977",
+    "109979",
+    "109980",
+    "109981",
+    "109982",
+    "109881",
+    "109985",
+    "109984",
+    "109983",
+    "109978",
+    "109976",
+    "109974"
    ],
    "fails": 0,
    "initialized": true
@@ -3015,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 7,
+   "fails": 8,
    "initialized": true
   },
   "Ten Oil": {
@@ -3038,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 7,
+   "fails": 8,
    "initialized": true
   },
   "Silleno": {
@@ -3090,7 +3095,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 210,
+   "fails": 211,
    "initialized": false
   },
   "KPO": {
@@ -3699,7 +3704,8 @@
     "https://www.nesfircroft.com/job/shop-mechanic-34043",
     "https://www.nesfircroft.com/job/mwd-specialist-34044",
     "https://www.nesfircroft.com/job/construction-superintendent-lq4n-structural",
-    "https://www.nesfircroft.com/job/technical-safetysenior-engineer-34049"
+    "https://www.nesfircroft.com/job/technical-safetysenior-engineer-34049",
+    "https://www.nesfircroft.com/job/procurement-admin"
    ],
    "fails": 0,
    "initialized": true
@@ -3935,7 +3941,9 @@
     "EF18199-en_US",
     "87912",
     "EF24518-en_US",
-    "EF23635-en_US"
+    "EF23635-en_US",
+    "87072",
+    "EF24447-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -4681,7 +4689,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 39,
+   "fails": 40,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4930,7 +4938,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 77,
+   "fails": 78,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4957,7 +4965,7 @@
   },
   "KMG": {
    "seen": [],
-   "fails": 6,
+   "fails": 7,
    "initialized": true
   },
   "KPMG Kazakhstan": {
