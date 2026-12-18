@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 9,
+   "fails": 10,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 9,
+   "fails": 10,
    "initialized": true
   },
   "Silleno": {
@@ -3095,7 +3095,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 212,
+   "fails": 213,
    "initialized": false
   },
   "KPO": {
@@ -3706,7 +3706,8 @@
     "https://www.nesfircroft.com/job/construction-superintendent-lq4n-structural",
     "https://www.nesfircroft.com/job/technical-safetysenior-engineer-34049",
     "https://www.nesfircroft.com/job/procurement-admin",
-    "https://www.nesfircroft.com/job/superviseur-hse--preparation-et-execution-darret-majeur-hf"
+    "https://www.nesfircroft.com/job/superviseur-hse--preparation-et-execution-darret-majeur-hf",
+    "https://www.nesfircroft.com/job/project-manager---facilities--pipeline"
    ],
    "fails": 0,
    "initialized": true
@@ -3946,7 +3947,7 @@
     "87072",
     "EF24447-en_US"
    ],
-   "fails": 1,
+   "fails": 0,
    "initialized": true
   },
   "PwC Kazakhstan": {
@@ -4690,7 +4691,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 41,
+   "fails": 42,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4939,7 +4940,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 79,
+   "fails": 80,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -4966,7 +4967,7 @@
   },
   "KMG": {
    "seen": [],
-   "fails": 8,
+   "fails": 9,
    "initialized": true
   },
   "KPMG Kazakhstan": {
@@ -5419,7 +5420,10 @@
     "104655168640",
     "104646989008",
     "104673231264",
-    "104679484880"
+    "104679484880",
+    "104738126928",
+    "104738127136",
+    "104738127088"
    ],
    "fails": 0,
    "initialized": true
