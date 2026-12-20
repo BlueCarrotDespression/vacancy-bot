@@ -7,9 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "106883",
-    "106882",
-    "105645",
     "100545",
     "105704",
     "105640",
@@ -3006,7 +3003,10 @@
     "110038",
     "110042",
     "110041",
-    "109783"
+    "109783",
+    "110045",
+    "110044",
+    "110043"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 21,
+   "fails": 22,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 21,
+   "fails": 22,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 224,
+   "fails": 225,
    "initialized": false
   },
   "KPO": {
@@ -3714,7 +3714,8 @@
     "https://www.nesfircroft.com/job/ics-security-engineer-34061",
     "https://www.nesfircroft.com/job/amo-technician--coiled-tubing-ct",
     "https://www.nesfircroft.com/job/amo-mechanic--coiled-tubing",
-    "https://www.nesfircroft.com/job/senior-mechanical-engineer-34062"
+    "https://www.nesfircroft.com/job/senior-mechanical-engineer-34062",
+    "https://www.nesfircroft.com/job/project-safety-compliance--smp-with-saudi-aramco"
    ],
    "fails": 0,
    "initialized": true
@@ -3959,7 +3960,8 @@
     "EF24363-en_US",
     "EF23418-en_US",
     "EF24648-en_US",
-    "EF23437-en_US"
+    "EF23437-en_US",
+    "EF23729-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -4706,7 +4708,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 53,
+   "fails": 54,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4955,7 +4957,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 91,
+   "fails": 92,
    "initialized": true
   },
   "AtyrauTechInvest": {
