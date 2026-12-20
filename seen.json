@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 23,
+   "fails": 24,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 23,
+   "fails": 24,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 226,
+   "fails": 227,
    "initialized": false
   },
   "KPO": {
@@ -3110,7 +3110,7 @@
     "https://hr.kpo.kz/vacancy/900",
     "https://hr.kpo.kz/vacancy/910"
    ],
-   "fails": 0,
+   "fails": 1,
    "initialized": true
   },
   "FIR Caspian": {
@@ -4708,7 +4708,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 55,
+   "fails": 56,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4957,7 +4957,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 93,
+   "fails": 94,
    "initialized": true
   },
   "AtyrauTechInvest": {
