@@ -7,10 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "105636",
-    "102667",
-    "103389",
-    "105999",
     "106484",
     "106483",
     "106500",
@@ -3006,7 +3002,11 @@
     "110069",
     "99246",
     "110068",
-    "110067"
+    "110067",
+    "110092",
+    "110091",
+    "110089",
+    "108357"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 27,
+   "fails": 28,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 27,
+   "fails": 28,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 230,
+   "fails": 231,
    "initialized": false
   },
   "KPO": {
@@ -3720,7 +3720,14 @@
     "https://www.nesfircroft.com/job/shut-down-team-lead",
     "https://www.nesfircroft.com/job/procurement-manager-34083",
     "https://www.nesfircroft.com/job/events--exhibitions-manager",
-    "https://www.nesfircroft.com/job/document-controller-34105"
+    "https://www.nesfircroft.com/job/document-controller-34105",
+    "https://www.nesfircroft.com/job/electrical-instrumentation--analyzer-manager-34123",
+    "https://www.nesfircroft.com/job/senior-commissioning-engineer-34117",
+    "https://www.nesfircroft.com/job/senior-project-cost-advisor",
+    "https://www.nesfircroft.com/job/pistenbully-operator-34126",
+    "https://www.nesfircroft.com/job/subsea-well-hook-up",
+    "https://www.nesfircroft.com/job/commissioning-director-34108",
+    "https://www.nesfircroft.com/job/senior-technical-safety-consultant"
    ],
    "fails": 0,
    "initialized": true
@@ -3994,7 +4001,8 @@
     "PWCECE775068WDEXTERNALENEA",
     "PWCECE776602WDEXTERNALENEA",
     "PWCECE780764WDEXTERNALENEA",
-    "PWCECE781438WDEXTERNALENEA"
+    "PWCECE781438WDEXTERNALENEA",
+    "PWCECE781494WDEXTERNALENEA"
    ],
    "fails": 0,
    "initialized": true
@@ -4713,7 +4721,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 59,
+   "fails": 60,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4962,7 +4970,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 97,
+   "fails": 98,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -5127,7 +5135,8 @@
     "https://kpmgcca.global.huntflow.io/vacancy/tax-consultant-5",
     "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-digital-cfo-consulting",
     "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-in-digital-cfo-1",
-    "https://kpmgcca.global.huntflow.io/vacancy/associate-project-finance"
+    "https://kpmgcca.global.huntflow.io/vacancy/associate-project-finance",
+    "https://kpmgcca.global.huntflow.io/vacancy/intern-qrm"
    ],
    "fails": 0,
    "initialized": true
@@ -5456,7 +5465,13 @@
     "104780528912",
     "104804110848",
     "104804110800",
-    "104804110816"
+    "104804110816",
+    "104890909152",
+    "104890909136",
+    "104878508400",
+    "104878508336",
+    "104878508256",
+    "104758071776"
    ],
    "fails": 0,
    "initialized": true
