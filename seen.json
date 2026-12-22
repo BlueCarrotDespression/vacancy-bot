@@ -7,26 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "106484",
-    "106483",
-    "106500",
-    "106911",
-    "103323",
-    "100674",
-    "106910",
-    "106909",
-    "106908",
-    "106907",
-    "106906",
-    "106905",
-    "106904",
-    "106903",
-    "106902",
-    "106901",
-    "106644",
-    "97566",
-    "97567",
-    "102293",
     "106900",
     "106899",
     "106898",
@@ -3006,7 +2986,27 @@
     "110092",
     "110091",
     "110089",
-    "108357"
+    "108357",
+    "110110",
+    "110063",
+    "110109",
+    "109787",
+    "110108",
+    "110107",
+    "110106",
+    "110105",
+    "110104",
+    "110103",
+    "110102",
+    "110101",
+    "110100",
+    "109804",
+    "110099",
+    "110096",
+    "106734",
+    "110095",
+    "110094",
+    "109772"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 29,
+   "fails": 30,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 29,
+   "fails": 30,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 232,
+   "fails": 233,
    "initialized": false
   },
   "KPO": {
@@ -3729,7 +3729,8 @@
     "https://www.nesfircroft.com/job/commissioning-director-34108",
     "https://www.nesfircroft.com/job/senior-technical-safety-consultant",
     "https://www.nesfircroft.com/job/operations-engineer-iii",
-    "https://www.nesfircroft.com/job/well-control-instructor-iv"
+    "https://www.nesfircroft.com/job/well-control-instructor-iv",
+    "https://www.nesfircroft.com/job/gws-inventory-advisor-34131"
    ],
    "fails": 0,
    "initialized": true
@@ -4723,7 +4724,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 61,
+   "fails": 62,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4972,7 +4973,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 99,
+   "fails": 100,
    "initialized": true
   },
   "AtyrauTechInvest": {
