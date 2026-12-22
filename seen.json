@@ -7,34 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "106900",
-    "106899",
-    "106898",
-    "106892",
-    "106897",
-    "106896",
-    "106895",
-    "106894",
-    "106893",
-    "106149",
-    "106352",
-    "105855",
-    "106958",
-    "104083",
-    "89559",
-    "106957",
-    "106956",
-    "106955",
-    "106939",
-    "106940",
-    "104132",
-    "106886",
-    "106944",
-    "106954",
-    "106744",
-    "106953",
-    "106290",
-    "104924",
     "106386",
     "106950",
     "106949",
@@ -3006,7 +2978,35 @@
     "106734",
     "110095",
     "110094",
-    "109772"
+    "109772",
+    "101128",
+    "110130",
+    "110129",
+    "110128",
+    "110127",
+    "110126",
+    "110125",
+    "110124",
+    "110122",
+    "110121",
+    "110120",
+    "108788",
+    "110119",
+    "110118",
+    "110054",
+    "105625",
+    "88607",
+    "85592",
+    "110117",
+    "106532",
+    "110116",
+    "110115",
+    "110114",
+    "105672",
+    "110113",
+    "110112",
+    "100091",
+    "110111"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 30,
+   "fails": 31,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 30,
+   "fails": 31,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 233,
+   "fails": 234,
    "initialized": false
   },
   "KPO": {
@@ -3295,7 +3295,9 @@
     "13546",
     "13547",
     "14689",
-    "14238"
+    "14238",
+    "14695",
+    "14692"
    ],
    "fails": 0,
    "initialized": true
@@ -3730,7 +3732,12 @@
     "https://www.nesfircroft.com/job/senior-technical-safety-consultant",
     "https://www.nesfircroft.com/job/operations-engineer-iii",
     "https://www.nesfircroft.com/job/well-control-instructor-iv",
-    "https://www.nesfircroft.com/job/gws-inventory-advisor-34131"
+    "https://www.nesfircroft.com/job/gws-inventory-advisor-34131",
+    "https://www.nesfircroft.com/job/lrling-stillas",
+    "https://www.nesfircroft.com/job/lrling-logistikkfaget",
+    "https://www.nesfircroft.com/job/lrling-industrirrleggerfaget",
+    "https://www.nesfircroft.com/job/lrling-automasjon",
+    "https://www.nesfircroft.com/job/lrling-ndt"
    ],
    "fails": 0,
    "initialized": true
@@ -3976,7 +3983,11 @@
     "EF23418-en_US",
     "EF24648-en_US",
     "EF23437-en_US",
-    "EF23729-en_US"
+    "EF23729-en_US",
+    "EF24706-en_US",
+    "EF24707-en_US",
+    "EF24704-en_US",
+    "EF24705-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -4724,7 +4735,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 62,
+   "fails": 63,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4973,7 +4984,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 100,
+   "fails": 101,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -5475,7 +5486,13 @@
     "104878508336",
     "104878508256",
     "104758071776",
-    "104901725536"
+    "104901725536",
+    "104925945872",
+    "104925946048",
+    "104925945856",
+    "104925945744",
+    "104925945824",
+    "104925945808"
    ],
    "fails": 0,
    "initialized": true
