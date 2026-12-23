@@ -7,29 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "106386",
-    "106950",
-    "106949",
-    "106948",
-    "106947",
-    "106946",
-    "105822",
-    "105922",
-    "106945",
-    "104536",
-    "106943",
-    "106942",
-    "90209",
-    "106941",
-    "106937",
-    "106938",
-    "106936",
-    "106931",
-    "106919",
-    "106935",
-    "106934",
-    "106933",
-    "106774",
     "106932",
     "106979",
     "106978",
@@ -3006,7 +2983,30 @@
     "110113",
     "110112",
     "100091",
-    "110111"
+    "110111",
+    "109802",
+    "104780",
+    "84383",
+    "110146",
+    "110144",
+    "110145",
+    "110143",
+    "110142",
+    "110140",
+    "109197",
+    "110139",
+    "109198",
+    "110027",
+    "110138",
+    "110137",
+    "110136",
+    "105826",
+    "110135",
+    "110123",
+    "110134",
+    "110133",
+    "110132",
+    "110131"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 32,
+   "fails": 33,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 32,
+   "fails": 33,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 235,
+   "fails": 236,
    "initialized": false
   },
   "KPO": {
@@ -4735,7 +4735,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 64,
+   "fails": 65,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4984,7 +4984,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 102,
+   "fails": 103,
    "initialized": true
   },
   "AtyrauTechInvest": {
