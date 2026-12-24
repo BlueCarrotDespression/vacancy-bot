@@ -7,33 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "106983",
-    "106982",
-    "106981",
-    "106980",
-    "107002",
-    "103275",
-    "106836",
-    "107000",
-    "102187",
-    "106201",
-    "106999",
-    "104172",
-    "105759",
-    "104847",
-    "93298",
-    "105002",
-    "106871",
-    "98603",
-    "96940",
-    "96942",
-    "100207",
-    "105219",
-    "102327",
-    "103856",
-    "104428",
-    "104692",
-    "105411",
     "106997",
     "105410",
     "106248",
@@ -3006,7 +2979,34 @@
     "110151",
     "110150",
     "110149",
-    "109202"
+    "109202",
+    "110192",
+    "110191",
+    "110190",
+    "110189",
+    "110188",
+    "110187",
+    "65473",
+    "73377",
+    "110185",
+    "110184",
+    "110183",
+    "110052",
+    "110182",
+    "110181",
+    "108776",
+    "110180",
+    "110179",
+    "110093",
+    "104064",
+    "109797",
+    "109796",
+    "104976",
+    "109780",
+    "109311",
+    "110178",
+    "110177",
+    "110176"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 35,
+   "fails": 36,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 35,
+   "fails": 36,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 238,
+   "fails": 239,
    "initialized": false
   },
   "KPO": {
@@ -4744,7 +4744,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 67,
+   "fails": 68,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4993,7 +4993,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 105,
+   "fails": 106,
    "initialized": true
   },
   "AtyrauTechInvest": {
