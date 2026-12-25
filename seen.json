@@ -7,46 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "106997",
-    "105410",
-    "106248",
-    "103178",
-    "105025",
-    "106996",
-    "106995",
-    "106994",
-    "106247",
-    "106527",
-    "91341",
-    "106341",
-    "106993",
-    "106992",
-    "105873",
-    "106991",
-    "105112",
-    "106562",
-    "106614",
-    "106789",
-    "107034",
-    "107035",
-    "105728",
-    "107033",
-    "107032",
-    "98761",
-    "107031",
-    "107030",
-    "107029",
-    "107028",
-    "68402",
-    "107027",
-    "104293",
-    "98472",
-    "107025",
-    "107026",
-    "107024",
-    "107023",
-    "107022",
-    "107021",
     "105448",
     "107017",
     "107006",
@@ -3006,7 +2966,47 @@
     "109311",
     "110178",
     "110177",
-    "110176"
+    "110176",
+    "106962",
+    "110214",
+    "110235",
+    "110234",
+    "110233",
+    "110232",
+    "110231",
+    "110230",
+    "110229",
+    "110228",
+    "110227",
+    "110226",
+    "110225",
+    "110224",
+    "110222",
+    "110223",
+    "110221",
+    "110211",
+    "110220",
+    "110219",
+    "110218",
+    "110216",
+    "110217",
+    "110215",
+    "110212",
+    "110213",
+    "110210",
+    "110209",
+    "110208",
+    "110207",
+    "110206",
+    "110205",
+    "103909",
+    "110203",
+    "110202",
+    "110201",
+    "110200",
+    "93938",
+    "110199",
+    "98799"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 36,
+   "fails": 37,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 36,
+   "fails": 37,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 239,
+   "fails": 240,
    "initialized": false
   },
   "KPO": {
@@ -3746,7 +3746,8 @@
     "https://www.nesfircroft.com/job/pcst-trainer-smp-with-saudi-aramco",
     "https://www.nesfircroft.com/job/lead-onshore-structural-engineer",
     "https://www.nesfircroft.com/job/lead-electrical-engineer-34168",
-    "https://www.nesfircroft.com/job/maintenance-plannerscheduler-34181"
+    "https://www.nesfircroft.com/job/maintenance-plannerscheduler-34181",
+    "https://www.nesfircroft.com/job/construction--facilities-hand"
    ],
    "fails": 0,
    "initialized": true
@@ -4744,7 +4745,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 68,
+   "fails": 69,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4993,7 +4994,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 106,
+   "fails": 107,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -5502,7 +5503,8 @@
     "104925945744",
     "104925945824",
     "104925945808",
-    "104959929088"
+    "104959929088",
+    "105008027264"
    ],
    "fails": 0,
    "initialized": true
