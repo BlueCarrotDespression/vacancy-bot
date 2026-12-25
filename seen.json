@@ -7,42 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "105448",
-    "107017",
-    "107006",
-    "107019",
-    "107020",
-    "96391",
-    "93190",
-    "89463",
-    "107018",
-    "107016",
-    "107005",
-    "92221",
-    "107014",
-    "107011",
-    "107015",
-    "104985",
-    "107012",
-    "107059",
-    "106557",
-    "106657",
-    "106656",
-    "106659",
-    "106535",
-    "106475",
-    "107067",
-    "99654",
-    "107066",
-    "107065",
-    "107064",
-    "107063",
-    "101525",
-    "107062",
-    "104920",
-    "106507",
-    "106134",
-    "107060",
     "107058",
     "107057",
     "107056",
@@ -3006,7 +2970,43 @@
     "110200",
     "93938",
     "110199",
-    "98799"
+    "98799",
+    "108551",
+    "110275",
+    "110274",
+    "110272",
+    "110264",
+    "110271",
+    "110270",
+    "106946",
+    "106942",
+    "110269",
+    "110268",
+    "110267",
+    "110266",
+    "110263",
+    "110262",
+    "110261",
+    "110260",
+    "105565",
+    "110258",
+    "110257",
+    "110256",
+    "110255",
+    "110174",
+    "110175",
+    "110254",
+    "110253",
+    "110252",
+    "110251",
+    "110250",
+    "110249",
+    "110248",
+    "110247",
+    "106855",
+    "106856",
+    "107023",
+    "107002"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 37,
+   "fails": 38,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 37,
+   "fails": 38,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 240,
+   "fails": 241,
    "initialized": false
   },
   "KPO": {
@@ -3297,7 +3297,9 @@
     "14689",
     "14238",
     "14695",
-    "14692"
+    "14692",
+    "14712",
+    "14708"
    ],
    "fails": 0,
    "initialized": true
@@ -4745,7 +4747,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 69,
+   "fails": 70,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -4994,7 +4996,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 107,
+   "fails": 108,
    "initialized": true
   },
   "AtyrauTechInvest": {
