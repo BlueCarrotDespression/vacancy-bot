@@ -7,46 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "107095",
-    "107094",
-    "92989",
-    "103677",
-    "105223",
-    "106506",
-    "107093",
-    "100706",
-    "107013",
-    "106797",
-    "107092",
-    "107090",
-    "106688",
-    "107089",
-    "107088",
-    "107087",
-    "106363",
-    "105350",
-    "107081",
-    "107127",
-    "107125",
-    "107126",
-    "107124",
-    "107123",
-    "107122",
-    "107121",
-    "107120",
-    "107117",
-    "107119",
-    "107118",
-    "102431",
-    "101675",
-    "107116",
-    "107115",
-    "103417",
-    "107114",
-    "101079",
-    "100092",
-    "89176",
-    "106740",
     "93923",
     "107112",
     "102854",
@@ -3006,7 +2966,47 @@
     "110374",
     "110373",
     "110371",
-    "110372"
+    "110372",
+    "110443",
+    "110442",
+    "110440",
+    "110439",
+    "89952",
+    "89954",
+    "110438",
+    "104985",
+    "110437",
+    "110436",
+    "110435",
+    "110434",
+    "110433",
+    "100955",
+    "101512",
+    "99337",
+    "110432",
+    "96617",
+    "98603",
+    "91341",
+    "96940",
+    "96942",
+    "100207",
+    "110430",
+    "103072",
+    "103856",
+    "104428",
+    "104692",
+    "105411",
+    "105410",
+    "106248",
+    "106247",
+    "110429",
+    "110428",
+    "110427",
+    "110426",
+    "110425",
+    "110424",
+    "110423",
+    "110422"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 52,
+   "fails": 53,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 52,
+   "fails": 53,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 255,
+   "fails": 256,
    "initialized": false
   },
   "KPO": {
@@ -3108,7 +3108,8 @@
     "https://hr.kpo.kz/vacancy/935",
     "https://hr.kpo.kz/vacancy/936",
     "https://hr.kpo.kz/vacancy/900",
-    "https://hr.kpo.kz/vacancy/910"
+    "https://hr.kpo.kz/vacancy/910",
+    "https://hr.kpo.kz/vacancy/937"
    ],
    "fails": 0,
    "initialized": true
@@ -3770,7 +3771,8 @@
     "https://www.nesfircroft.com/job/field-operator--iraq-lng-terminal",
     "https://www.nesfircroft.com/job/senior-innkjper-34188",
     "https://www.nesfircroft.com/job/control-room-operator---iraq-lng-terminal",
-    "https://www.nesfircroft.com/job/mechanical-technician--iraq-lng-terminal"
+    "https://www.nesfircroft.com/job/mechanical-technician--iraq-lng-terminal",
+    "https://www.nesfircroft.com/job/head-project-control--services-34194"
    ],
    "fails": 0,
    "initialized": true
@@ -4021,7 +4023,8 @@
     "EF24707-en_US",
     "EF24704-en_US",
     "EF24705-en_US",
-    "EF25015-en_US"
+    "EF25015-en_US",
+    "EF25053-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -4769,7 +4772,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 84,
+   "fails": 85,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -5018,7 +5021,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 122,
+   "fails": 123,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -5529,7 +5532,14 @@
     "104925945824",
     "104925945808",
     "104959929088",
-    "105008027264"
+    "105008027264",
+    "105221718160",
+    "105221718192",
+    "105221718208",
+    "105211152880",
+    "105214486224",
+    "105214486256",
+    "105199442720"
    ],
    "fails": 0,
    "initialized": true
