@@ -7,37 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "106020",
-    "107040",
-    "105124",
-    "107039",
-    "105281",
-    "107038",
-    "74745",
-    "103071",
-    "106335",
-    "104283",
-    "104267",
-    "99236",
-    "107079",
-    "107078",
-    "107077",
-    "107076",
-    "101790",
-    "104187",
-    "101867",
-    "102408",
-    "102478",
-    "104836",
-    "107075",
-    "105987",
-    "106616",
-    "98155",
-    "107074",
-    "107073",
-    "107072",
-    "106988",
-    "100276",
     "103752",
     "106742",
     "80290",
@@ -3006,7 +2975,38 @@
     "98201",
     "104293",
     "110294",
-    "110293"
+    "110293",
+    "110369",
+    "106910",
+    "106354",
+    "106868",
+    "104942",
+    "104269",
+    "95958",
+    "94370",
+    "100164",
+    "92167",
+    "110365",
+    "110364",
+    "110362",
+    "110361",
+    "110360",
+    "110359",
+    "110358",
+    "110356",
+    "110354",
+    "110353",
+    "110351",
+    "110350",
+    "110349",
+    "109661",
+    "109660",
+    "109424",
+    "102463",
+    "105612",
+    "110334",
+    "110335",
+    "110333"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 50,
+   "fails": 51,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 50,
+   "fails": 51,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 253,
+   "fails": 254,
    "initialized": false
   },
   "KPO": {
@@ -3303,7 +3303,12 @@
     "14709",
     "14691",
     "14710",
-    "14713"
+    "14713",
+    "14723",
+    "14718",
+    "14724",
+    "14722",
+    "14714"
    ],
    "fails": 0,
    "initialized": true
@@ -3754,7 +3759,12 @@
     "https://www.nesfircroft.com/job/lead-electrical-engineer-34168",
     "https://www.nesfircroft.com/job/maintenance-plannerscheduler-34181",
     "https://www.nesfircroft.com/job/construction--facilities-hand",
-    "https://www.nesfircroft.com/job/piping-supervisor-34106"
+    "https://www.nesfircroft.com/job/piping-supervisor-34106",
+    "https://www.nesfircroft.com/job/mechanical--senior-engineer-pre",
+    "https://www.nesfircroft.com/job/field-operator--iraq-lng-terminal",
+    "https://www.nesfircroft.com/job/senior-innkjper-34188",
+    "https://www.nesfircroft.com/job/control-room-operator---iraq-lng-terminal",
+    "https://www.nesfircroft.com/job/mechanical-technician--iraq-lng-terminal"
    ],
    "fails": 0,
    "initialized": true
@@ -4004,7 +4014,8 @@
     "EF24706-en_US",
     "EF24707-en_US",
     "EF24704-en_US",
-    "EF24705-en_US"
+    "EF24705-en_US",
+    "EF25015-en_US"
    ],
    "fails": 0,
    "initialized": true
@@ -4752,7 +4763,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 82,
+   "fails": 83,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -5001,7 +5012,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 120,
+   "fails": 121,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -5167,7 +5178,8 @@
     "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-digital-cfo-consulting",
     "https://kpmgcca.global.huntflow.io/vacancy/senior-consultant-in-digital-cfo-1",
     "https://kpmgcca.global.huntflow.io/vacancy/associate-project-finance",
-    "https://kpmgcca.global.huntflow.io/vacancy/intern-qrm"
+    "https://kpmgcca.global.huntflow.io/vacancy/intern-qrm",
+    "https://kpmgcca.global.huntflow.io/vacancy/product-owner-clients-markets"
    ],
    "fails": 0,
    "initialized": true
