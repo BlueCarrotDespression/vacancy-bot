@@ -7,37 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "103752",
-    "106742",
-    "80290",
-    "107044",
-    "106807",
-    "58825",
-    "102433",
-    "96262",
-    "102990",
-    "105619",
-    "107103",
-    "96617",
-    "106709",
-    "107102",
-    "107100",
-    "99884",
-    "107101",
-    "102937",
-    "103072",
-    "107099",
-    "106781",
-    "105132",
-    "105507",
-    "97401",
-    "99468",
-    "78137",
-    "103722",
-    "107098",
-    "107097",
-    "107096",
-    "103168",
     "107095",
     "107094",
     "92989",
@@ -3006,7 +2975,38 @@
     "105612",
     "110334",
     "110335",
-    "110333"
+    "110333",
+    "110399",
+    "110379",
+    "98718",
+    "110397",
+    "110396",
+    "110395",
+    "110394",
+    "110393",
+    "110391",
+    "110392",
+    "110390",
+    "110389",
+    "110388",
+    "110386",
+    "110385",
+    "110377",
+    "110384",
+    "110383",
+    "110381",
+    "110382",
+    "100860",
+    "110238",
+    "110239",
+    "110380",
+    "92456",
+    "110376",
+    "110375",
+    "110374",
+    "110373",
+    "110371",
+    "110372"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 51,
+   "fails": 52,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 51,
+   "fails": 52,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 254,
+   "fails": 255,
    "initialized": false
   },
   "KPO": {
@@ -3308,7 +3308,13 @@
     "14718",
     "14724",
     "14722",
-    "14714"
+    "14714",
+    "14711",
+    "14716",
+    "14720",
+    "14721",
+    "14717",
+    "14726"
    ],
    "fails": 0,
    "initialized": true
@@ -4763,7 +4769,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 83,
+   "fails": 84,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -5012,7 +5018,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 121,
+   "fails": 122,
    "initialized": true
   },
   "AtyrauTechInvest": {
