@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 56,
+   "fails": 57,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 56,
+   "fails": 57,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 259,
+   "fails": 260,
    "initialized": false
   },
   "KPO": {
@@ -3786,7 +3786,8 @@
     "https://www.nesfircroft.com/job/surface-well-test-chief-operator-33965",
     "https://www.nesfircroft.com/job/specialist-vfd-artificial-lift",
     "https://www.nesfircroft.com/job/lease-operator-saturday",
-    "https://www.nesfircroft.com/job/night-rider-i"
+    "https://www.nesfircroft.com/job/night-rider-i",
+    "https://www.nesfircroft.com/job/mechanical-technician-iii-34205"
    ],
    "fails": 0,
    "initialized": true
@@ -4786,7 +4787,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 88,
+   "fails": 89,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -5035,7 +5036,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 126,
+   "fails": 127,
    "initialized": true
   },
   "AtyrauTechInvest": {
