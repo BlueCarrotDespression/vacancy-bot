@@ -7,35 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "106313",
-    "107111",
-    "107109",
-    "95962",
-    "106809",
-    "106808",
-    "107108",
-    "107107",
-    "89205",
-    "106662",
-    "106488",
-    "107106",
-    "107105",
-    "107104",
-    "100639",
-    "103809",
-    "103875",
-    "107128",
-    "107129",
-    "106706",
-    "106989",
-    "106990",
-    "107134",
-    "107004",
-    "107132",
-    "107133",
-    "104703",
-    "90554",
-    "106832",
     "105836",
     "107131",
     "106275",
@@ -3006,7 +2977,36 @@
     "110445",
     "110444",
     "110420",
-    "109454"
+    "109454",
+    "110459",
+    "110329",
+    "110411",
+    "110457",
+    "110456",
+    "110455",
+    "110454",
+    "110453",
+    "110441",
+    "110244",
+    "100788",
+    "110288",
+    "110287",
+    "110286",
+    "110452",
+    "110284",
+    "94932",
+    "110451",
+    "110450",
+    "106950",
+    "110402",
+    "109306",
+    "110400",
+    "110398",
+    "110449",
+    "110448",
+    "110431",
+    "110447",
+    "110446"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 54,
+   "fails": 55,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 54,
+   "fails": 55,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 257,
+   "fails": 258,
    "initialized": false
   },
   "KPO": {
@@ -3315,7 +3315,10 @@
     "14720",
     "14721",
     "14717",
-    "14726"
+    "14726",
+    "14693",
+    "14673",
+    "14715"
    ],
    "fails": 0,
    "initialized": true
@@ -4779,7 +4782,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 86,
+   "fails": 87,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -5028,7 +5031,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 124,
+   "fails": 125,
    "initialized": true
   },
   "AtyrauTechInvest": {
