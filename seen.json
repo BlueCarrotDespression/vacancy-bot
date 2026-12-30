@@ -7,34 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "105836",
-    "107131",
-    "106275",
-    "107130",
-    "105869",
-    "106887",
-    "106545",
-    "106056",
-    "103320",
-    "105504",
-    "106690",
-    "105595",
-    "107154",
-    "105304",
-    "107153",
-    "106696",
-    "107152",
-    "107151",
-    "107150",
-    "107149",
-    "107148",
-    "107147",
-    "105589",
-    "107145",
-    "107146",
-    "94916",
-    "91873",
-    "100916",
     "97700",
     "104497",
     "106888",
@@ -3006,7 +2978,35 @@
     "110448",
     "110431",
     "110447",
-    "110446"
+    "110446",
+    "110488",
+    "110487",
+    "110486",
+    "110485",
+    "110467",
+    "110484",
+    "110483",
+    "110482",
+    "110480",
+    "110479",
+    "110478",
+    "110477",
+    "110476",
+    "110475",
+    "110474",
+    "110473",
+    "110472",
+    "110471",
+    "110470",
+    "110469",
+    "110468",
+    "110466",
+    "110465",
+    "110464",
+    "110463",
+    "110460",
+    "110462",
+    "110461"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 55,
+   "fails": 56,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 55,
+   "fails": 56,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 258,
+   "fails": 259,
    "initialized": false
   },
   "KPO": {
@@ -3318,7 +3318,8 @@
     "14726",
     "14693",
     "14673",
-    "14715"
+    "14715",
+    "14737"
    ],
    "fails": 0,
    "initialized": true
@@ -3782,7 +3783,10 @@
     "https://www.nesfircroft.com/job/production-optimisation-team-leader-34183",
     "https://www.nesfircroft.com/job/senior-ei-engineer-33917",
     "https://www.nesfircroft.com/job/lead-tax-specialist-2---tax-operations_mb30",
-    "https://www.nesfircroft.com/job/surface-well-test-chief-operator-33965"
+    "https://www.nesfircroft.com/job/surface-well-test-chief-operator-33965",
+    "https://www.nesfircroft.com/job/specialist-vfd-artificial-lift",
+    "https://www.nesfircroft.com/job/lease-operator-saturday",
+    "https://www.nesfircroft.com/job/night-rider-i"
    ],
    "fails": 0,
    "initialized": true
@@ -4782,7 +4786,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 87,
+   "fails": 88,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -5031,7 +5035,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 125,
+   "fails": 126,
    "initialized": true
   },
   "AtyrauTechInvest": {
