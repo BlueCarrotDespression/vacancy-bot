@@ -7,33 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "106888",
-    "107144",
-    "107143",
-    "106603",
-    "101348",
-    "107141",
-    "107091",
-    "105045",
-    "100103",
-    "103555",
-    "104589",
-    "106397",
-    "107140",
-    "107139",
-    "98442",
-    "106620",
-    "103725",
-    "104190",
-    "100563",
-    "101561",
-    "107138",
-    "103772",
-    "106142",
-    "106667",
-    "106141",
-    "107175",
-    "107174",
     "105736",
     "107173",
     "107172",
@@ -3006,7 +2979,34 @@
     "110462",
     "110461",
     "110419",
-    "110489"
+    "110489",
+    "110519",
+    "110517",
+    "110516",
+    "110515",
+    "110514",
+    "110513",
+    "110512",
+    "110511",
+    "100545",
+    "110510",
+    "105704",
+    "104315",
+    "110509",
+    "110508",
+    "110507",
+    "110506",
+    "110505",
+    "110504",
+    "110503",
+    "110502",
+    "110498",
+    "102327",
+    "110481",
+    "98290",
+    "110415",
+    "110497",
+    "110496"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 58,
+   "fails": 59,
    "initialized": true
   },
   "Ten Oil": {
@@ -3043,7 +3043,7 @@
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 58,
+   "fails": 59,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 261,
+   "fails": 262,
    "initialized": false
   },
   "KPO": {
@@ -3789,7 +3789,8 @@
     "https://www.nesfircroft.com/job/night-rider-i",
     "https://www.nesfircroft.com/job/mechanical-technician-iii-34205",
     "https://www.nesfircroft.com/job/quality-inspector-33957",
-    "https://www.nesfircroft.com/job/pipestress---senior-engineer-33975"
+    "https://www.nesfircroft.com/job/pipestress---senior-engineer-33975",
+    "https://www.nesfircroft.com/job/electrical-engineer--smp-with-saudi-aramco"
    ],
    "fails": 0,
    "initialized": true
@@ -4789,7 +4790,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 90,
+   "fails": 91,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -5038,7 +5039,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 128,
+   "fails": 129,
    "initialized": true
   },
   "AtyrauTechInvest": {
@@ -5556,7 +5557,8 @@
     "105211152880",
     "105214486224",
     "105214486256",
-    "105199442720"
+    "105199442720",
+    "105278163760"
    ],
    "fails": 0,
    "initialized": true
