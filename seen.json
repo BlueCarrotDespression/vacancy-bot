@@ -7,9 +7,6 @@
   },
   "Samruk-Kazyna (qsamruk)": {
    "seen": [
-    "107170",
-    "107169",
-    "107168",
     "101792",
     "101831",
     "106518",
@@ -3006,7 +3003,10 @@
     "110521",
     "110520",
     "110518",
-    "109238"
+    "109238",
+    "110524",
+    "110523",
+    "110522"
    ],
    "fails": 0,
    "initialized": true
@@ -3020,7 +3020,7 @@
     "https://bolashak.gov.kz/ru/vakansii/2026-11-12-menedzher-upravleniya-ameriki-sng-i-okeanii",
     "https://bolashak.gov.kz/ru/vakansii/menedzher-upravleniya-strategii-i-mezhdunarodnogo-sotrudnichestva-11-11-2026"
    ],
-   "fails": 60,
+   "fails": 61,
    "initialized": true
   },
   "Ten Oil": {
@@ -3038,12 +3038,12 @@
     "https://tenoil.kz/%d0%b8%d0%bd%d0%b6%d0%b5%d0%bd%d0%b5%d1%80-%d0%bf%d1%82%d0%be-project-technical-office-engineer",
     "https://tenoil.kz/%d0%b8%d0%bd%d0%b6%d0%b5%d0%bd%d0%b5%d1%80-%d0%ba%d0%b8%d0%bf%d0%b8%d0%b0-instrumentation-engineer"
    ],
-   "fails": 1,
+   "fails": 0,
    "initialized": true
   },
   "KazTransOil": {
    "seen": [],
-   "fails": 60,
+   "fails": 61,
    "initialized": true
   },
   "Silleno": {
@@ -3096,7 +3096,7 @@
   },
   "Worley": {
    "seen": [],
-   "fails": 263,
+   "fails": 264,
    "initialized": false
   },
   "KPO": {
@@ -3790,7 +3790,10 @@
     "https://www.nesfircroft.com/job/mechanical-technician-iii-34205",
     "https://www.nesfircroft.com/job/quality-inspector-33957",
     "https://www.nesfircroft.com/job/pipestress---senior-engineer-33975",
-    "https://www.nesfircroft.com/job/electrical-engineer--smp-with-saudi-aramco"
+    "https://www.nesfircroft.com/job/electrical-engineer--smp-with-saudi-aramco",
+    "https://www.nesfircroft.com/job/_5-axis-cnc-operator",
+    "https://www.nesfircroft.com/job/payroll-specialist-34091",
+    "https://www.nesfircroft.com/job/mechanical-technician-i-ii-or-iii"
    ],
    "fails": 0,
    "initialized": true
@@ -4790,7 +4793,7 @@
     "/job/PG-OTHER-PAPUA-NEW-GUINEA/Services-Advisor---Contract-Performance-Mgmt_R171046-1",
     "/job/CA-BC-FORT-ST-JOHN-10415-89-AVENUE/Driver-III_R169813"
    ],
-   "fails": 92,
+   "fails": 93,
    "initialized": true
   },
   "Halliburton Kazakhstan": {
@@ -5039,7 +5042,7 @@
     "/job/The-Hague/Payroll-Manager-Netherlands_R214260-1",
     "/job/Kuwait---Oil-Company/Technical-Team-Assistant_R215153-1"
    ],
-   "fails": 130,
+   "fails": 131,
    "initialized": true
   },
   "AtyrauTechInvest": {
